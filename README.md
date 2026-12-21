@@ -16,7 +16,7 @@ A collection of my academic projects and research work from the **BSc in Compute
 
 ---
 
-## 🎓 MSc Projects: Instituto Superior Técnico
+## 🎓 MSc Projects
 
 | Project | Course | Tech | Link |
 |---|---|---|---|
@@ -35,7 +35,7 @@ A collection of my academic projects and research work from the **BSc in Compute
 
 ---
 
-## 🎓 BSc Projects: Faculty of Sciences, ULisbon
+## 🎓 BSc Projects
 
 | Project | Course | Tech | Link |
 |---|---|---|---|
